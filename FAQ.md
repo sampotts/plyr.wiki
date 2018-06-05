@@ -21,4 +21,4 @@ When applicable, check that your problem doesn't happen without Plyr (see [#1](h
 
 If you are following the [documentation](https://github.com/sampotts/plyr/#plyr), are using the __latest version__ of Plyr, and aren't getting any errors in your code, then it may be a Plyr bug. If you can't find it in our [issue list](https://github.com/sampotts/plyr/issues), then please create a new issue. First try to find relevant causal factors and describe the problem as detailed as possible. Does it happen with specific options arguments and/or specific browsers? Can the problem be seen on [plyr.io](https://plyr.io/)? If not, can you recreate it in a minimal online environment like jsfiddle, codepen or jsbin?
 
-If you don't think it's a Plyr bug, but still need help, please use our [Slack](https://bit.ly/plyr-chat) for support. You still need to provide the same information or we won't be able to help you.
+If you don't think it's a Plyr bug, but still need help, please use our [Slack](https://bit.ly/plyr-chat) for support. __You still need to provide the same information__ or we won't be able to help you.
