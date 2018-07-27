@@ -2,15 +2,22 @@ When you're asking for help or reporting an issue, someone else has to take thei
 
 *If the problem happens on the demo at [plyr.io](https://plyr.io/), skip to [describing the problem](#describe-the-problem).*
 
-### Check the console for errors
+### Check for errors
 
-Before going further, start by checking the developer console for errors. If you don't know how to do this, use a search engine to find it (it varies per browser and operating system).
+Before going further, verify that
+* You are using the latest version of Plyr.
+* You are following the documentation correctly (https://github.com/sampotts/plyr/)
+* You aren't getting any errors in the developer console.
+
+If you don't know how to use the developer console. Please use a search engine to find it (it varies per browser and operating system).
 
 If you have errors. Check where in the code they happened. If it's your code, then it's probably your mistake too and not something you should be asking us, while if it's Plyr code it's likely a Plyr bug (it's not always this simple though).
 
 ### Isolate the issue
 
 Remove everything you don't need to demonstrate the issue. Keep *only* the HTML and CSS needed to show the problem, *only* the javascript code related to the problem, and no external frameworks or libraries, unless the issue *only* happen with the specific library or framework.
+
+This also means you should remove Plyr and use native HTML5 video when applicable, to verify this really is a Plyr issue.
 
 If you don't know how the problem is happening, remove one isolated part at the time while testing if the problem remains. Doing this often helps you find out if it was a mistake that you made, or external factor that's not related to Plyr. If it's neither of these it'll help you get closer to the issue.
 
